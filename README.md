@@ -18,7 +18,8 @@ A server in the IT Department is configured as the DHCP server, providing dynami
 ## [Video Demonstration]() 
  
 ## Network Topology
- 
+ <img width="1460" height="700" alt="topology" src="https://github.com/user-attachments/assets/b66c1e5a-b575-48ca-a16b-6e0442e6fdf8" />
+
 **Devices Used**
 - 2x Cisco 2911 Routers
 - 2x Cisco 2960 Switches
